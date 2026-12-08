@@ -39,7 +39,7 @@ TARGETS_COMMON =		\
 # Finnish analysis:
 # -------------------
 
-$(PREFIX).automorf.hfst: $(AP_SRC1)/$(LANG1).automorf.hfst
+$(PREFIX1).automorf.hfst: $(AP_SRC1)/$(LANG1).automorf.hfst
 	cp -v $< $@
 
 
