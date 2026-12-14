@@ -4274,7 +4274,7 @@
     <e><p><l>kuuri<s n="n"/></l><r>Kur<s n="n"/><s n="f"/></r></p></e>
     <e><p><l>kuurous<s n="n"/></l><r>Gehörlosigkeit<s n="n"/><s n="f"/></r></p></e>
     <e><p><l>kuusikulmio<s n="n"/></l><r>Sechseck<s n="n"/><s n="nt"/></r></p></e>
-    <e><p><l>kuusi<s n="n"/></l><r>Tanne<s n="n"/><s n="f"/></r></p></e>
+    <e><p><l>kuusi<s n="n"/></l><r>Fichte<s n="n"/><s n="f"/></r></p></e>
     <e><p><l>kuu<s n="n"/></l><r>Mond<s n="n"/><s n="m"/></r></p></e>
     <e><p><l>kuutamo<s n="n"/></l><r>Mondlicht<s n="n"/><s n="nt"/></r></p></e>
     <e><p><l>kuutamo<s n="n"/></l><r>Mondschein<s n="n"/><s n="m"/></r></p></e>
@@ -6186,9 +6186,8 @@
     <e><p><l>närhi<s n="n"/></l><r>Eichelhäher<s n="n"/></r></p></e>
     <e><p><l>näytelmä<s n="n"/></l><r>Bühnenstück<s n="n"/></r></p></e>
     <e><p><l>näytelmä<s n="n"/></l><r>Bühnenwerk<s n="n"/></r></p></e>
-    <e><p><l>näytelmä<s n="n"/></l><r>Herstellung<s n="n"/><s n="f"/></r></p></e>
     <e><p><l>näytelmä<s n="n"/></l><r>Schauspiel<s n="n"/><s n="nt"/></r></p></e>
-    <e><p><l>näytelmä<s n="n"/></l><r>Theaterstück<s n="n"/></r></p></e>
+    <e><p><l>näytelmä<s n="n"/></l><r>Theaterstück<s n="n"/><s n="nt"/></r></p></e>
     <e><p><l>näytteillepanija<s n="n"/></l><r>Schausteller<s n="n"/><s n="m"/></r></p></e>
     <e><p><l>näytteillepano<s n="n"/></l><r>Aufmachung<s n="n"/><s n="f"/></r></p></e>
     <e><p><l>näytteillepano<s n="n"/></l><r>Ausstellung<s n="n"/><s n="f"/></r></p></e>
@@ -9185,7 +9184,8 @@
     <e><p><l>tapahtuma<s n="n"/></l><r>Ereignis<s n="n"/><s n="nt"/></r></p></e>
     <e><p><l>tapahtuma<s n="n"/></l><r>Geschehen<s n="n"/><s n="nt"/></r></p></e>
     <e><p><l>tapahtuma<s n="n"/></l><r>Veranstaltung<s n="n"/><s n="f"/></r></p></e>
-    <e><p><l>tapa<s n="n"/></l><r>Begriff<s n="n"/><s n="m"/></r></p></e>
+    <e><p><l>tapa<s n="n"/></l><r>Art<s n="n"/><s n="f"/></r></p></e>
+    <e><p><l>tapa<s n="n"/></l><r>Gewohnheit<s n="n"/><s n="f"/></r></p></e>
     <e><p><l>tapa<s n="n"/></l><r>Weise<s n="n"/></r></p></e>
     <e><p><l>tapaus<s n="n"/></l><r>Fall<s n="n"/><s n="m"/></r></p></e>
     <e><p><l>tapaus<s n="n"/></l><r>Instanz<s n="n"/><s n="f"/></r></p></e>
@@ -13352,7 +13352,6 @@
     <e><p><l>samoin<s n="adv"/></l><r>gleich<s n="adv"/></r></p></e>
     <e><p><l>samoin<s n="adv"/></l><r>selber<s n="adv"/></r></p></e>
     <e><p><l>sanallisesti<s n="adv"/></l><r>verbal<s n="adv"/></r></p></e>
-    <e><p><l>sattumalta<s n="adv"/></l><r>übrigens<s n="adv"/></r></p></e>
     <e><p><l>sattumalta<s n="adv"/></l><r>zufällig<s n="adv"/></r></p></e>
     <e><p><l>seisaallaan<s n="adv"/></l><r>aufstehend<s n="adv"/></r></p></e>
     <e><p><l>sekaisin<s n="adv"/></l><r>durcheinander<s n="adv"/></r></p></e>
@@ -14384,9 +14383,7 @@
     <e><p><l>kadehtia<s n="vblex"/></l><r>missgönnen<s n="vblex"/></r></p></e>
     <e><p><l>kadehtia<s n="vblex"/></l><r>neiden<s n="vblex"/></r></p></e>
     <e><p><l>kadota<s n="vblex"/></l><r>verlaufen<s n="vblex"/></r></p></e>
-    <e><p><l>kadota<s n="vblex"/></l><r>vermissen<s n="vblex"/></r></p></e>
     <e><p><l>kadota<s n="vblex"/></l><r>verschollen<s n="vblex"/></r></p></e>
-    <e><p><l>kadota<s n="vblex"/></l><r>verschwinden<s n="vblex"/></r></p></e>
     <e><p><l>kadota<s n="vblex"/></l><r>verschwinden<s n="vblex"/></r></p></e>
     <e><p><l>kahdentaa<s n="vblex"/></l><r>zweieren<s n="vblex"/></r></p></e>
     <e><p><l>kahlata<s n="vblex"/></l><r>waten<s n="vblex"/></r></p></e>
@@ -15587,7 +15584,6 @@
     <e><p><l>punnita<s n="vblex"/></l><r>wägen<s n="vblex"/></r></p></e>
     <e><p><l>puntaroida<s n="vblex"/></l><r c="with spirit level / plummet to measure (c.f. ausloten)">loten<s n="vblex"/></r></p></e>
     <e><p><l>puolittaa<s n="vblex"/></l><r>halbieren<s n="vblex"/></r></p></e>
-    <e><p><l>puolustaa<s n="vblex"/></l><r>beklagen<s n="vblex"/></r></p></e>
     <e><p><l>puolustaa<s n="vblex"/></l><r>beteuern<s n="vblex"/></r></p></e>
     <e><p><l>puolustaa<s n="vblex"/></l><r>verteidigen<s n="vblex"/></r></p></e>
     <e><p><l>puolustaa<s n="vblex"/></l><r>verteidigen<s n="vblex"/></r></p></e>
@@ -15626,7 +15622,6 @@
     <e><p><l>pysähtyä<s n="vblex"/></l><r>stoppen<s n="vblex"/></r></p></e>
     <e><p><l>pysähtyä<s n="vblex"/></l><r>stoppen<s n="vblex"/></r></p></e>
     <e><p><l>pysäyttää<s n="vblex"/></l><r>aufhalten<s n="vblex"/></r></p></e>
-    <e><p><l>pysäyttää<s n="vblex"/></l><r>zurufen<s n="vblex"/></r></p></e>
     <e><p><l>pyytää<s n="vblex"/></l><r>auffordern<s n="vblex"/></r></p></e>
     <e><p><l>pyytää<s n="vblex"/></l><r>bitten<s n="vblex"/></r></p></e>
     <e><p><l>pyytää<s n="vblex"/></l><r>bitten<s n="vblex"/></r></p></e>
@@ -16770,7 +16765,7 @@
     <e r="RL" c="on phone etc."><p><l>vastata<s n="vblex"/></l><r>zurückrufen<s n="vblex"/></r></p></e>
     <e r="RL" c="on phone etc."><p><l>vastata<s n="vblex"/></l><r>zurückrufen<s n="vblex"/></r></p></e>
     <e r="RL" c="when recalling defective products"><p><l>vetää<s n="vblex"/></l><r>zurückrufen<s n="vblex"/></r></p></e>
-    <e r="RL"><p><l>kadota<s n="vblex"/></l><r>verschellen<s n="vblex"/></r></p></e>
+    <e r="RL"><p><l>kadota<s n="vblex"/></l><r>verschollen<s n="vblex"/></r></p></e>
     <e r="RL"><p><l>sulkea<s n="vblex"/></l><r c="schotten ... ab">schotten<s n="vblex"/></r></p></e>
 
 
@@ -18378,7 +18373,6 @@
     <e><p><l>tiukka<s n="adj"/></l><r>rigid<s n="adj"/></r></p></e>
     <e><p><l>tiukka<s n="adj"/></l><r>streng<s n="adj"/></r></p></e>
     <e><p><l>tiukka<s n="adj"/></l><r>strikt<s n="adj"/></r></p></e>
-    <e><p><l>todellinen<s n="adj"/></l><r>aktuell<s n="adj"/></r></p></e>
     <e><p><l>todellinen<s n="adj"/></l><r>faktisch<s n="adj"/></r></p></e>
     <e><p><l>todellinen<s n="adj"/></l><r>genau<s n="adj"/></r></p></e>
     <e><p><l>todellinen<s n="adj"/></l><r>real<s n="adj"/></r></p></e>
